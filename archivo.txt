@@ -6,3 +6,4 @@ Fecha de creacion: 2026
 Autor del proyecto: Leidy
 Descripcion: Practica de Git
 Version final del documento
+Aprender es importante
