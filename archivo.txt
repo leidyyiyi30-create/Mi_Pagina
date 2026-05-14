@@ -8,3 +8,4 @@ Descripcion: Practica de Git
 Version final del documento
 Aprender es importante
 Somos personas inteligentes teniendo conocimiento en si mismos
+La disciplina conduce al exito
