@@ -3,3 +3,4 @@ Agregando saludo inicial
 Agregando saludo inicial
 Nombre del proyecto: Taller Git
 Fecha de creacion: 2026
+Autor del proyecto: Leidy
